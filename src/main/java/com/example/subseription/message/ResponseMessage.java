@@ -1,0 +1,12 @@
+package com.example.subseription.message;
+
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+@Builder
+public class ResponseMessage {
+    private Boolean success;;
+    private String message;
+    private Object data;
+}
